@@ -1,0 +1,26 @@
+table {
+  border: 1px solid black;
+  width: 50%;
+  margin: 0 auto;
+  border-collapse: collapse;
+}
+
+table tbody td {
+  background: red;
+  text-align: center;
+}
+h1 {
+  color: blue;
+  background: rgb(0, 208, 255);
+  text-align: center;
+}
+.d1 {
+  background: green;
+}  
+thead {
+  background: yellow;
+}
+.s{
+    color: rgb(2, 0, 0);
+    background:white;
+}
